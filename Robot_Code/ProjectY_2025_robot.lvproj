@@ -61,7 +61,7 @@
 			<Item Name="AutoAlign Setpoints.ctl" Type="VI" URL="../AutoAlign/Implementation/AutoAlign Setpoints.ctl"/>
 			<Item Name="AutoAlign Published Globals.vi" Type="VI" URL="../AutoAlign/Implementation/AutoAlign Published Globals.vi"/>
 			<Item Name="AutoAlign Command Helper.vi" Type="VI" URL="../AutoAlign/Implementation/Infrastructure/AutoAlign Command Helper.vi"/>
-			<Item Name="StartAlign.vi" Type="VI" URL="../AutoAlign/Commands/StartAlign.vi"/>
+			<Item Name="Align_Left.vi" Type="VI" URL="../AutoAlign/Commands/Align_Left.vi"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
@@ -95,7 +95,7 @@
 		<Property Name="target.RTTarget.ApplicationPath" Type="Path">/home/lvuser/natinst/bin/startup.rtexe</Property>
 		<Property Name="target.RTTarget.EnableFileSharing" Type="Bool">true</Property>
 		<Property Name="target.RTTarget.IPAccess" Type="Str">+*</Property>
-		<Property Name="target.RTTarget.LaunchAppAtBoot" Type="Bool">false</Property>
+		<Property Name="target.RTTarget.LaunchAppAtBoot" Type="Bool">true</Property>
 		<Property Name="target.RTTarget.VIPath" Type="Path">/home/lvuser/natinst/bin</Property>
 		<Property Name="target.server.app.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="target.server.control.propertiesEnabled" Type="Bool">true</Property>
@@ -779,7 +779,7 @@ AddOutputFilter chunkFilter
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{D2136F65-FD06-4AC9-A317-10E44B9EF7A4}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_version.build" Type="Int">59</Property>
+				<Property Name="Bld_version.build" Type="Int">76</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin/startup.rtexe</Property>
